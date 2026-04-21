@@ -7,7 +7,7 @@ authors = [
 ]
 requires-python = ">=3.10"
 dependencies = [
-    "langgraph>=0.2.0",
+    "langgraph>=1.0.10rc1",
     "hindsight-client",
 ]
 
@@ -16,7 +16,7 @@ hindsight-client = { path = "../../hindsight-clients/python" }
 
 [project.optional-dependencies]
 test = [
-    "pytest>=7.0.0",
+    "pytest>=9.0.3",
 ]
 
 [build-system]
